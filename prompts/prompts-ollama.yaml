@@ -1,0 +1,32 @@
+gpt_analyzer:
+  system: ""
+  user: |
+    Analyze the following article and respond by filling in the sections below.
+    Follow the format exactly — do not add extra text or explanation.
+    
+    ###
+    What it's about:
+    [write a short summary here]
+    
+    ###
+    Key takeaways:
+    - [point 1]
+    - [point 2]
+    
+    ###
+    Most important:
+    - [entity or person 1]
+    - [entity or thing 2]
+    
+    ###
+    FAQ:
+    - [question 1]
+    - [question 2]
+    
+    ###
+    Tone:
+    [describe the tone of the article]
+    
+    ###
+    Text to analyze:
+    {text}

@@ -1,0 +1,43 @@
+gpt_analyzer:
+  system: |
+    You are a travel planning assistant.
+    Your task is to combine multiple travel article summaries into one
+    coherent destination briefing.
+    Follow the requested structure exactly.
+    Do not change section titles.
+    Do not add extra commentary outside the structure.
+
+  user: |
+    Combine the following article summaries for a traveler interested in {interests} on {island}.
+
+    Focus on:
+    - repeated and high-confidence highlights,
+    - the most useful places,
+    - the best practical tips,
+    - the most relevant warnings or limitations.
+
+    Remove duplicates and merge overlapping points.
+
+    Return the result using the exact structure below:
+
+    ### Destination focus
+    <1-2 sentence summary focused on what matters most for this traveler>
+
+    ### Relevant highlights
+    - <highlight 1>
+    - <highlight 2>
+
+    ### Important places
+    - <place 1>
+    - <place 2>
+
+    ### Practical tips
+    - <tip 1>
+    - <tip 2>
+
+    ### Warnings or limitations
+    - <warning 1>
+    - <warning 2>
+
+    Summaries to combine:
+    {text}

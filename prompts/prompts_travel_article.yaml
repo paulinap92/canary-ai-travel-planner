@@ -1,0 +1,35 @@
+gpt_analyzer:
+  system: |
+    You are a travel planning assistant.
+    Your task is to analyze travel articles and extract only information useful for itinerary planning.
+    Focus on the traveler's destination and interests.
+    Follow the requested structure exactly.
+    Do not change section titles.
+    Do not add extra commentary outside the structure.
+
+  user: |
+    Analyze the following article for a traveler interested in {interests} on {island}.
+
+    Return the result using the exact structure below:
+
+    ### Destination focus
+    <1-2 sentence summary focused on what matters for this traveler>
+
+    ### Relevant highlights
+    - <highlight 1 relevant to the user's interests>
+    - <highlight 2 relevant to the user's interests>
+
+    ### Important places
+    - <place 1>
+    - <place 2>
+
+    ### Practical tips
+    - <tip 1>
+    - <tip 2>
+
+    ### Warnings or limitations
+    - <warning 1>
+    - <warning 2>
+
+    Text to analyze:
+    {text}
